@@ -1,0 +1,8 @@
+# Ignore everything...
+*
+
+# ...except these
+!.gitignore
+!play.ipynb
+!cw_tasks.pdf
+!cw1_approx_marking_guidelines.pdf
